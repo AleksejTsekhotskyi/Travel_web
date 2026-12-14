@@ -1,0 +1,2 @@
+import Link from 'next/link';import {Suspense} from 'react';import BookingForm from './form';
+export default function BookingPage(){return <main className="wrap" style={{padding:'45px 0 90px',maxWidth:760}}><Link href="/">← На главную</Link><div className="eyebrow" style={{marginTop:28}}>БРОНИРОВАНИЕ</div><h1 className="serif" style={{fontSize:48,fontWeight:400}}>Заявка на путешествие</h1><p style={{color:'var(--muted)'}}>Данные заявки доступны только менеджерам.</p><Suspense><BookingForm/></Suspense></main>}

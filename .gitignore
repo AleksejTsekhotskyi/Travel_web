@@ -1,0 +1,10 @@
+node_modules/
+.next/
+.next-dev/
+.env
+.env.*
+!.env.example
+.DS_Store
+my-app/
+work/
+promt_TS.md
