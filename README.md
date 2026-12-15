@@ -14,7 +14,7 @@
 1. Установите Node.js 20 или новее.
 2. Установите зависимости: `npm ci`.
 3. Скопируйте `.env.example` в `.env.local` и заполните собственными значениями.
-4. В SQL Editor Supabase выполните миграции `001_initial.sql` — `004_site_content.sql` по порядку.
+4. В SQL Editor Supabase выполните миграции `001_initial.sql` — `005_booking_rate_limit.sql` по порядку.
 5. Запустите `npm run dev`.
 
 Без Supabase сайт использует демонстрационные туры, но заявки и CRM требуют рабочей базы.
